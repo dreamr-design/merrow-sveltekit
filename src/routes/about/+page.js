@@ -1,0 +1,1 @@
+export const load = () => ({"title":"About | Merrow & Lisle Private Real Estate","description":"Since 1998, Merrow & Lisle has sold remarkable houses in Greenwich, Darien and Westport. Meet the six principals, the rules we keep, and the story of the firm."});

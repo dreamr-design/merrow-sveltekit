@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Fees | Merrow & Lisle Private Real Estate","description":"Merrow & Lisle publishes its fees: Buyer Search at 2 percent, Private Treaty at 1.9 percent, Signature Listing at 2.5 percent and Estate Mandate at 2.9 percent, all paid at closing."});
